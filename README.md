@@ -77,7 +77,7 @@ Keyboard, no hardware:
 ros2 run cmd_vel_ros2 keyboard_teleop
 ```
 
-Check your axis mapping before wiring anything up:
+Check the axis mapping before wiring anything up:
 
 ```bash
 ros2 run joy joy_node
@@ -127,11 +127,11 @@ Mega, so nothing in these sketches needs renumbering.
 > 5 V logic need level shifters, and feeding 5 V into a 3.3 V pin will damage the
 > board. Check each connection before powering up.
 
-### If you must stay on the Mega
+### Staying on the Mega
 
-Keep ROS 1 on that board, or bridge it: run a small serial protocol of your own
-between the Mega and a host-side ROS 2 node. That is more work than swapping the
-board, which is why the board swap is the recommendation here.
+Keep ROS 1 on that board, or bridge it with a small custom serial protocol
+between the Mega and a host-side ROS 2 node. That is more work than swapping
+the board, which is why the board swap is recommended.
 
 ## What changed from ROS 1
 
